@@ -14,11 +14,21 @@ A terminal UI application for browsing and downloading GitHub releases.
 ```bash
 pip install -r requirements.txt
 ```
+## Optional:
 
+Add this in your .bashrc/.zshrc file or easier access:
+```bash
+alias gitd="python3 $HOME/path/to/repo/gitd.py"
+```
 ## Usage
 
 ```bash
 python gitd.py [owner/repo]
+```
+Or on MacOS/Linux:
+
+```bash
+python3 gitd.py [owner/repo]
 ```
 
 ### Keyboard Shortcuts
